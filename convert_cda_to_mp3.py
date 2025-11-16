@@ -1,4 +1,5 @@
 # A python script to convert CDA files to MP3 format using pydub and ffmpeg
+# Just a curious script for personal use
 import subprocess
 import os
 
